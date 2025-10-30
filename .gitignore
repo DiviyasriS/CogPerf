@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+outputs/
+wandb/
+logs/
+.DS_Store
+.cache/
+.mypy_cache/
+.pytest_cache/
+.checkpoints/
+**/.ipynb_checkpoints/
